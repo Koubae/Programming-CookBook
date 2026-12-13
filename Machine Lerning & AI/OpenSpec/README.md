@@ -19,7 +19,52 @@ Relevant docs:
 ### Example
 
 
-### Docs
+# Docs
+
 -   **`openspec/specs/`** = the **current accepted specification** of the system: “how the service is expected to behave now.”
 -   **`openspec/changes/`** = **proposed or in-progress changes** to that specification: “what we want to change, why, how, and what implementation work is needed.”
 
+
+## Folder Structure
+
+In practice: **read `specs/` to understand current behavior; read active `changes/` to understand what is being planned or built next.**
+
+
+### `openspec/specs/`
+
+
+This folder contains the **main, authoritative specs**, grouped by capability.
+
+Each capability has a `spec.md` file describing requirements and scenarios. 
+
+These files represent the behavior that has been accepted into the system’s baseline specification.
+
+---- 
+
+
+###  `openspec/changes/`
+
+This folder contains **change proposals**. Each subfolder is one logical change, for example:
+
+A change folder usually contains:
+
+-   `proposal.md` — why the change exists and what will change
+-   `design.md` — implementation design, decisions, risks, trade-offs
+-   `tasks.md` — implementation checklist
+-   `specs/<capability>/spec.md` — the **delta spec**: requirements this change adds, modifies, or removes
+-   `.openspec.yaml` — OpenSpec metadata
+  
+
+lifecycle is:
+
+```bash
+idea
+  ↓
+openspec/changes/my-change/       proposal + design + delta specs + tasks
+  ↓ implementation/review
+openspec archive
+  ↓
+openspec/specs/                   updated current truth
+openspec/changes/archive/...      historical record
+
+```
