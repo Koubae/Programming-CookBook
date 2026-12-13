@@ -1185,6 +1185,16 @@ golangci-lint fmt -d
  # limit to a subtree        
 golangci-lint fmt ./internal/...  
 
+
+# vulnerabilities
+go install golang.org/x/vuln/cmd/govulncheck@latest
+govulncheck ./...
+
+
+go version                      # check what you build with now
+go get go@1.26.9                # or 1.27.2; updates the go directive
+go mod edit -toolchain=go1.26.9
+go mod tidy
 ```
 
 @java
