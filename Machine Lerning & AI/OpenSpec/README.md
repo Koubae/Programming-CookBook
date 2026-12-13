@@ -70,6 +70,7 @@ openspec/changes/archive/...      historical record
 ## Terminology
 
 * Spec-Driven Development (SDD)
-* Capability is a self-contained area of system behavior (like user-auth) described in its own living spec file, `openspec/specs/<capability>/spec`.md.
-
-
+* Capabilit: A self-contained area of system behavior (like user-auth) described in its own living spec file, `openspec/specs/<capability>/spec`.md.
+* artifact: One of the documents created inside a change folder to plan and describe that change.
+  The default workflow produces four artifacts, in order: `proposal → specs → design → tasks`.
+  Example of artifacts: `proposal, specs, design, tasks`
