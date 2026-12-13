@@ -12,17 +12,15 @@ Relevant docs:
 
 ### Video Tutorial
 
-* []()
-* []()
-* []()
+* [Beginner's Guide to Spec-Driven Development (SDD) With OpenSpec](https://www.youtube.com/watch?v=9MImID9o8MQ&t=383s)
 
-### Example
 
 
 # Docs
 
 -   **`openspec/specs/`** = the **current accepted specification** of the system: “how the service is expected to behave now.”
 -   **`openspec/changes/`** = **proposed or in-progress changes** to that specification: “what we want to change, why, how, and what implementation work is needed.”
+
 
 
 ## Folder Structure
@@ -68,3 +66,10 @@ openspec/specs/                   updated current truth
 openspec/changes/archive/...      historical record
 
 ```
+
+## Terminology
+
+* Spec-Driven Development (SDD)
+* capability: 
+
+
