@@ -70,6 +70,6 @@ openspec/changes/archive/...      historical record
 ## Terminology
 
 * Spec-Driven Development (SDD)
-* capability: 
+* Capability is a self-contained area of system behavior (like user-auth) described in its own living spec file, `openspec/specs/<capability>/spec`.md.
 
 
